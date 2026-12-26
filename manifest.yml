@@ -1,0 +1,18 @@
+modules:
+  jira:adminPage:
+    - key: where-used-admin-page
+      resource: main
+      render: native
+      title: Where Used
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+permissions:
+  scopes:
+    - read:jira-work # custom fields, filters, projects
+    - manage:jira-configuration # statuses, workflows, field contexts, scheme mappings
+    - manage:jira-project # screens and screen schemes
+app:
+  id: ari:cloud:ecosystem::app/94a341f1-9c23-48f6-b9fb-3634eae1ef0f
+  runtime:
+    name: nodejs24.x
