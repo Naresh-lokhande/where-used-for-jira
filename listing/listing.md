@@ -129,14 +129,12 @@ The form asks why the app needs each scope. All three are used for reading only;
 | Does it show personal data? | Only the display name of a saved filter's owner, read from Jira and shown on the page. It is not stored or sent anywhere. |
 | Is it eligible for Runs on Atlassian? | The Forge CLI reported the deployed production version as eligible. |
 
-## Still needed before submitting
+## Links
 
-These cannot be drafted here because they are your own links:
-
-- Documentation URL
-- Support contact or URL
-- Privacy policy URL
-- End-user terms (Atlassian offers a standard agreement you can select)
+- Documentation URL: https://naresh-lokhande.github.io/where-used-for-jira/
+- Privacy policy URL: https://naresh-lokhande.github.io/where-used-for-jira/privacy
+- Support URL: https://github.com/Naresh-lokhande/where-used-for-jira/issues
+- End-user terms: select Atlassian's standard agreement in the form, or supply your own.
 
 ## Artwork
 
